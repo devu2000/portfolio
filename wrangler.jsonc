@@ -1,0 +1,9 @@
+{
+  "name": "portfolio",
+  "compatibility_date": "2026-12-23",
+  "assets": {
+    "directory": "./dist",            // the built site
+    "not_found_handling": "404-page"  // used once you add a 404 page
+  },
+  "previews": {}                      // needed for the preview links in step 7
+}
