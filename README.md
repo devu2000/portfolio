@@ -32,7 +32,7 @@ Connect the deployed Worker to your domain in Cloudflare after verifying the bui
 
 ## Before publishing
 
-- Replace `hello@yourdomain.com` in `src/pages/index.astro` with the email address you want public.
+- Replace `devanshuy7@gmail.com` in `src/pages/index.astro` with the email address you want public.
 - Replace the LinkedIn and GitHub destination URLs with your profiles.
 - Verify the wording of your role, experience, stack and project stages. The site intentionally labels independent ideas as concepts/explorations rather than shipped products.
 - Add your own images using the guidance in `public/images/README.md`; the current image areas are deliberate designed placeholders, not broken image links.
