@@ -1,9 +1,12 @@
 {
   "name": "portfolio",
   "compatibility_date": "2026-12-23",
+  // Every page is prerendered by `npm run build`; Cloudflare only serves files.
   "assets": {
-    "directory": "./dist",            // the built site
-    "not_found_handling": "404-page"  // used once you add a 404 page
+    "directory": "./dist",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page" // serves dist/404.html, written by scripts/postbuild.mjs
   },
-  "previews": {}                      // needed for the preview links in step 7
+  "preview_urls": true,
+  "previews": {}
 }
