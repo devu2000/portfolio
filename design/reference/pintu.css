@@ -1,0 +1,8 @@
+/* Pintu's moods: same five parts every time, only the angles change */
+.sheet8 { position: relative; width: 1440px; height: 900px; overflow: hidden; display: grid; grid-template-columns: 356px minmax(0, 1fr); gap: 44px; padding: 52px 56px 40px 60px; }
+.sheet8 .limewash { height: 900px; }
+.who8 { position: relative; } .who8 h1 { font-weight: 800; font-stretch: 125%; font-size: 104px; line-height: .9; color: #fffdf4; -webkit-text-stroke: .026em var(--red); paint-order: stroke fill; text-shadow: .01em .01em 0 var(--red), .02em .02em 0 var(--red), .03em .03em 0 var(--red), .04em .04em 0 var(--red), .05em .05em 0 var(--red); }
+.who8 p { margin-top: 26px; font-weight: 600; font-size: 23px; line-height: 1.24; } .who8 h2 { margin: 40px 0 6px; font-weight: 800; font-size: 25px; } .who8 li { padding: 10px 0 8px; border-top: 2px solid var(--ink); font-size: 18px; line-height: 1.3; }
+.moods { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 30px; align-content: space-between; }
+.moods figure { display: grid; grid-template-rows: 262px auto; } .moods svg { width: 100%; height: 262px; overflow: visible; }
+.moods figcaption { padding: 14px 0 0; font-size: 17px; line-height: 1.32; min-height: 128px; } .moods b { display: block; margin-bottom: 2px; font-weight: 800; font-size: 21px; }
