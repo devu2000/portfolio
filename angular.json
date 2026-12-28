@@ -31,7 +31,13 @@
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles/fonts.css",
+              "src/styles/wall.css",
+              "src/styles/inner.css",
+              "src/styles/sentinel.css",
+              "src/styles/leave-office.css",
+              "src/styles/wiring.css",
+              "src/styles/places.css"
             ],
             "server": "src/main.server.ts",
             "outputMode": "static",

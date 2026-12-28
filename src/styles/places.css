@@ -1,0 +1,105 @@
+/* Positions that were style="" attributes in the kit. The security policy blocks those.
+   Each class is written twice so it still wins, as an inline style did.
+   They get proper names in the next stage. */
+.at1.at1 { left:12%; }
+.at2.at2 { left:88%; }
+.at3.at3 { position:absolute; }
+.at4.at4 { left:3%; top:86px; width:26px; transform:rotate(12deg); }
+.at5.at5 { left:37%; top:70px; width:16px; transform:rotate(-20deg); }
+.at6.at6 { left:73%; top:96px; width:30px; transform:rotate(8deg); }
+.at7.at7 { left:80%; top:176px; width:18px; transform:rotate(-14deg); }
+.at8.at8 { left:88%; top:118px; width:22px; transform:rotate(30deg); }
+.at9.at9 { left:95%; top:200px; width:27px; transform:rotate(-6deg); }
+.at10.at10 { left:92%; top:74px; width:34px; }
+.at11.at11 { left:46%; top:640px; width:20px; transform:rotate(16deg); }
+.at12.at12 { left:30%; top:792px; width:28px; transform:rotate(-24deg); }
+.at13.at13 { --H:748px; }
+.at14.at14 { --x:calc(var(--side) + var(--full) - 80px - clamp(196px, 16vw, 224px) - clamp(14px, 2.4vw, 34px) - var(--w)); }
+.at15.at15 { left:44px; }
+.at16.at16 { left:calc(100% - 46px); transform:rotate(7deg); }
+.at17.at17 { --x:calc(var(--side) + var(--full) - 80px - var(--w)); }
+.at18.at18 { left:50%; }
+.at19.at19 { --H:900px; --cy:206px; }
+.at20.at20 { --x:var(--side); }
+.at21.at21 { left:52px; transform:rotate(-6deg); }
+.at22.at22 { left:calc(100% - 52px); transform:rotate(5deg); }
+.at23.at23 { left:44px; transform:rotate(-4deg); }
+.at24.at24 { left:calc(100% - 44px); transform:rotate(9deg); }
+.at25.at25 { --H:604px; --cy:222px; }
+.at26.at26 { left:62px; transform:rotate(5deg); }
+.at27.at27 { left:calc(100% - 62px); transform:rotate(-7deg); }
+.at28.at28 { --x:calc(var(--side) + 580px + (var(--full) - 80px - 1108px)*.42); }
+.at29.at29 { left:50%; transform:rotate(-5deg); }
+.at30.at30 { --x:calc(var(--side) + var(--full) - 80px - 236px - (var(--full) - 80px - 1108px)*.16); }
+.at31.at31 { left:38px; transform:rotate(-7deg); }
+.at32.at32 { left:calc(100% - 38px); transform:rotate(6deg); }
+.at33.at33 { --H:548px; --cy:40px; }
+.at34.at34 { --x:calc(var(--side) + (var(--full) - 80px - 1072px)*.06); }
+.at35.at35 { left:54px; transform:rotate(-9deg); }
+.at36.at36 { left:calc(100% - 54px); transform:rotate(4deg); }
+.at37.at37 { --x:calc(var(--side) + 384px + (var(--full) - 80px - 1072px)*.5); }
+.at38.at38 { left:50px; transform:rotate(6deg); }
+.at39.at39 { left:calc(100% - 50px); transform:rotate(-4deg); }
+.at40.at40 { --x:calc(var(--side) + var(--full) - 80px - 358px); }
+.at41.at41 { left:46px; transform:rotate(-5deg); }
+.at42.at42 { left:calc(100% - 46px); transform:rotate(9deg); }
+.at43.at43 { --H:690px; --cy:214px; }
+.at44.at44 { left:60px; transform:rotate(-5deg); }
+.at45.at45 { left:calc(100% - 60px); transform:rotate(8deg); }
+.at46.at46 { --x:calc(var(--side) + 520px + (var(--full) - 80px - 960px)*.3); }
+.at47.at47 { left:50%; transform:rotate(3deg); }
+.at48.at48 { --x:calc(var(--side) + 756px + (var(--full) - 80px - 960px)*.56); --w:200px; }
+.at49.at49 { left:50%; transform:rotate(-6deg); }
+.at50.at50 { --r:-12deg; }
+.at51.at51 { --stock:#c5352a; --r:9deg; color:#fff; }
+.at52.at52 { --r:-4deg; }
+.at53.at53 { --stock:#e2d9f3; --r:14deg; }
+.at54.at54 { --stock:#e4f0d8; --r:-9deg; }
+.at55.at55 { --stock:#ffc61a; --r:6deg; }
+.at56.at56 { --r:-6deg; }
+.at57.at57 { --stock:#f2edd8; --r:-16deg; }
+.at58.at58 { --stock:#f7bfcb; --r:11deg; }
+.at59.at59 { --r:-11deg; }
+.at60.at60 { --stock:#b9d9ec; --r:-7deg; }
+.at61.at61 { --stock:#ffe27a; --r:12deg; }
+.at62.at62 { --stock:#ffd0b8; --r:-10deg; }
+.at63.at63 { display:inline-flex; align-items:center; }
+.at64.at64 { --H:760px; --cy:76px; }
+.at65.at65 { --x:calc(50% - 660px); }
+.at66.at66 { left:calc(100% - 60px); transform:rotate(6deg); }
+.at67.at67 { --x:calc(50% - 244px); }
+.at68.at68 { left:80px; transform:rotate(-5deg); }
+.at69.at69 { left:calc(100% - 80px); transform:rotate(6deg); }
+.at70.at70 { --x:calc(50% + 338px); }
+.at71.at71 { left:50px; transform:rotate(-5deg); }
+.at72.at72 { left:calc(100% - 50px); transform:rotate(6deg); }
+.at73.at73 { --H:690px; --cy:60px; }
+.at74.at74 { --x:calc(50% - 540px); }
+.at75.at75 { left:14%; transform:rotate(-5deg); }
+.at76.at76 { left:86%; transform:rotate(6deg); }
+.at77.at77 { --H:500px; --cy:44px; }
+.at78.at78 { --x:calc(50% - 640px); }
+.at79.at79 { --x:calc(50% - 206px); }
+.at80.at80 { --x:calc(50% + 240px); }
+.at81.at81 { display:contents; }
+.at82.at82 { left:108px; top:196px; width:232px; height:136px; }
+.at83.at83 { left:430px; top:196px; width:262px; height:136px; }
+.at84.at84 { left:734px; top:206px; transform:rotate(1.4deg); }
+.at85.at85 { left:22px; }
+.at86.at86 { left:232px; --t:70deg; }
+.at87.at87 { left:452px; --t:-30deg; }
+.at88.at88 { left:672px; --t:110deg; }
+.at89.at89 { left:858px; --t:45deg; }
+.at90.at90 { left:706px; top:372px; }
+.at91.at91 { left:276px; }
+.at92.at92 { left:508px; }
+.at93.at93 { left:742px; }
+.at94.at94 { left:108px; top:556px; width:216px; height:158px; }
+.at95.at95 { left:340px; top:556px; width:216px; height:158px; }
+.at96.at96 { left:572px; top:556px; width:216px; height:158px; }
+.at97.at97 { left:804px; top:556px; width:206px; height:158px; }
+.at98.at98 { left:112px; top:798px; width:236px; }
+.at99.at99 { --k:#cf3a2d; }
+.at100.at100 { --k:#f0b400; }
+.at101.at101 { --k:#2b62b8; }
+.at102.at102 { left:60px; top:938px; width:352px; text-align:right; }

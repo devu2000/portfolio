@@ -1,0 +1,6 @@
+/* Inner pages hang in the same room */
+.inner { background: var(--dado); color: #eaf5f1; padding-bottom: 90px; }
+.inner .top2 { position: relative; z-index: 4; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding: 14px max(24px, calc((100% - 1320px) / 2)) 0; font-weight: 600; }
+.inner .top2 a { display: inline-flex; align-items: center; min-height: 44px; }
+.inner .hang { color: var(--ink); }
+.inner .line { --full: min(100%, 1400px); }
