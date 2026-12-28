@@ -129,7 +129,7 @@ Write the way Devanshu would explain it to a friend who also codes: short, concr
 - Words from home are welcome when they're the real word: chit, tiffin, bio-data, viva, "kindly". Never as decoration.
 - Errors say what to do next: "Add your email so I can reply."
 - No em dashes, no exclamation marks, no "passionate", "crafted", "seamless", "journey", "elevate".
-- **Never invent a fact about him.** No employer, date, number, user count or client that isn't in `src/data/me.ts`. If something is missing, wrap it in `<Check>` so it shows up yellow, and say so in your summary.
+- **Never invent a fact about him.** No employer, date, number, user count or client that isn't in `src/app/data/me.ts`. If something is missing, write it as `check('…')` so it shows up yellow, and say so in your summary.
 - Sample data is labelled as sample data, on the paper itself.
 
 ## Things that will bite you
@@ -147,7 +147,7 @@ Learned while building the reference. Keep these when you port it.
 9. A string with loads on it hangs in straight runs between the pins. Solve that rest shape once per change, then add a damped wave on top.
 10. Playwright waits for things to stop moving, and these never do. Run tests with `reducedMotion: 'reduce'`, or click by coordinates.
 11. The whole page is in the HTML. With JavaScript off, every paper is there, still and readable.
-12. No `style="…"` attributes in the HTML. The reference uses them for positions, but the site's security policy (`security.csp` in Astro) blocks them without a word and the wall collapses. Give each paper its own class. Setting styles from JavaScript is fine.
+12. No `style="…"` attributes in the HTML. The reference uses them for positions, but the site's security policy (in `public/_headers`) blocks them and the wall collapses. Give each paper its own class. Setting styles from JavaScript is fine.
 13. Weak phones: if frames average over 28 ms for two seconds, drop the far shadows and the blade shadow, then update papers every second frame. Never ask the visitor about it.
 
 ## Floor
@@ -158,7 +158,7 @@ Below this nothing ships.
 - Text contrast 4.5 to 1, large lettering 3 to 1, light on and light off.
 - Touch targets 44px, except the four screws, which are meant to be fiddly. No sideways scroll at 360px.
 - No page errors, no axe violations at 390, 820, 1366 and 1440 wide.
-- Home page: under 20 KB of JavaScript and 180 KB of fonts over the network. No third-party requests.
+- Home page: under 110 KB of JavaScript, compressed, and 180 KB of fonts over the network. No third-party requests.
 - The wall works with every server except Cloudflare switched off.
 
 ## Reference files

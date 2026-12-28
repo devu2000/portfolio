@@ -1,49 +1,57 @@
-# Devanshu Yadav — Portfolio
+# Devanshu Yadav, hung up to dry
 
-A single-page editorial portfolio built with Astro and deployed as static assets to Cloudflare Workers.
+My portfolio. A turquoise wall in Pune with my work hanging from strings to dry, a ceiling fan you can turn down to 0 to get just the CV, and Pintu, a safety pin who helps.
 
-## Development
+It is an Angular 22 app, but every page is prerendered to plain HTML at build time, so Cloudflare only ever serves files. With JavaScript off, every page is still there and readable.
 
-Requires Node.js 22.23.4 or newer and npm.
+The design rules are in [design/DESIGN.md](design/DESIGN.md), and the same design working in a browser is in [design/reference](design/reference).
+
+## Run it
+
+Needs Node 24 (see `.nvmrc`; 22.22.3+ and 26+ work too) and npm.
 
 ```sh
-npm install
-npm run dev
+npm ci
+npm start          # dev server, http://localhost:4200
 ```
 
-The local site runs at http://localhost:4321.
-
-## Build and preview
+To see the built site the way Cloudflare serves it, with the same headers and 404 page:
 
 ```sh
 npm run build
-npm run preview
+npm run preview    # http://localhost:4322
 ```
 
-## Deploy
-
-The Wrangler configuration in this project points to `./dist`:
+Tests (Playwright, axe, and a pixel comparison against `design/reference`):
 
 ```sh
-npx wrangler deploy
+npx playwright install chromium firefox webkit   # once
+npm test
 ```
 
-Connect the deployed Worker to your domain in Cloudflare after verifying the build and preview.
+## Pages
 
-## Before publishing
+| Address | Page |
+|---|---|
+| `/` | the wall |
+| `/making/sentinel` | Sentinel |
+| `/leave-office` | Leave Application Office |
+| `/wiring` | behind the switchboard |
+| `/cv` | the CV on its own |
+| anything else | the 404 page |
 
-- Replace `devanshuy7@gmail.com` in `src/pages/index.astro` with the email address you want public.
-- Replace the LinkedIn and GitHub destination URLs with your profiles.
-- Verify the wording of your role, experience, stack and project stages. The site intentionally labels independent ideas as concepts/explorations rather than shipped products.
-- Add your own images using the guidance in `public/images/README.md`; the current image areas are deliberate designed placeholders, not broken image links.
-- Add project-specific links only when the relevant work is ready to be public.
+## How it gets to Cloudflare
 
-## Structure
+The site is a Cloudflare Worker with static assets and no Worker code. Cloudflare's Git integration builds every push:
 
-```text
-src/pages/index.astro   Main portfolio
-src/pages/404.astro     Custom not-found page
-public/favicon.svg      Site favicon
-public/images/README.md Image slot and photography guidance
-wrangler.jsonc          Cloudflare Workers static asset configuration
-```
+1. It installs with `npm ci`, using the Node version in `.nvmrc`.
+2. It runs `npm run build`. Angular prerenders every route into `dist/`, and `scripts/postbuild.mjs` copies `dist/404/index.html` to `dist/404.html`.
+3. It deploys `dist/` as configured in `wrangler.jsonc`: no trailing slashes, `404.html` for missing pages, and preview URLs for branches.
+
+`main` is the live site. Any other branch gets a preview URL. `public/_headers` sets the security policy, which allows no inline styles and no inline scripts, and caches fonts for a year.
+
+To deploy by hand: `npx wrangler deploy`. To check what would go up without deploying: `npx wrangler deploy --dry-run`.
+
+### If `wrangler dev` won't start on Windows
+
+Wrangler supports Windows 11 only. If `npm run preview` fails, serve `dist/` any other way to look at it. The headers and 404 handling then won't match Cloudflare's.
