@@ -1,6 +1,6 @@
 /* A stand-in for the real thing: the letter follows a template here. On the site a model writes it,
-import { hangWall } from './wall.js';
    and each whistle is a real event arriving over the stream. */
+import { hangWall } from './wall.js';
 export function startLeave(room) {
   const stop = hangWall(room), q = (s) => room.querySelector(s), qa = (s) => Array.from(room.querySelectorAll(s)), calm = matchMedia('(prefers-reduced-motion: reduce)');
   const why = q('#why'), page = q('[data-letter]'), verdict = q('[data-verdict]'), because = q('[data-because]'), told = q('[data-told]'), stove = q('.stove'), tally = qa('.tally i'), evs = qa('[data-ev]'), cook = q('[data-cook]');

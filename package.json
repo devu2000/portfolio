@@ -7,7 +7,8 @@
     "build": "ng build",
     "postbuild": "node scripts/postbuild.mjs",
     "preview": "wrangler dev --port 4322",
-    "watch": "ng build --watch --configuration development"
+    "watch": "ng build --watch --configuration development",
+    "test": "playwright test"
   },
   "private": true,
   "packageManager": "npm@11.20.0",
@@ -27,7 +28,12 @@
     "@angular/build": "^22.3.2",
     "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^22.3.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^22.12.0",
+    "@types/pngjs": "^6.0.5",
+    "pixelmatch": "^8.0.0",
+    "pngjs": "^7.0.0",
     "prettier": "^3.8.1",
     "typescript": "~6.0.2",
     "wrangler": "^4.177.0"
