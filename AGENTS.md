@@ -8,7 +8,7 @@ Devanshu Yadav's portfolio: "Hung up to dry". Angular 22, every page prerendered
 
 ```
 npm ci              install exactly what the lock file says
-npm start           dev server on http://localhost:4200
+npm start           dev server on http://localhost:4200 (npm run dev does the same)
 npm run build       prerender every page into dist/ (postbuild copies dist/404/index.html to dist/404.html)
 npm run preview     wrangler dev --port 4322: serves dist the way Cloudflare will
 npm test            build, preview, then Playwright at 390, 820, 1366 and 1440 wide

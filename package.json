@@ -4,6 +4,7 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
+    "dev": "ng serve",
     "build": "ng build",
     "postbuild": "node scripts/postbuild.mjs",
     "preview": "wrangler dev --port 4322",

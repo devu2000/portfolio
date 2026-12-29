@@ -12,7 +12,7 @@ Needs Node 24 (see `.nvmrc`; 22.22.3+ and 26+ work too) and npm.
 
 ```sh
 npm ci
-npm start          # dev server, http://localhost:4200
+npm start          # dev server, http://localhost:4200 (or npm run dev)
 ```
 
 To see the built site the way Cloudflare serves it, with the same headers and 404 page:
